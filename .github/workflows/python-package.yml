@@ -64,9 +64,9 @@ jobs:
 #        twine check build/*cpython*
     # Uploads artifact
     - name: Upload Artifact
-      uses: actions/upload-artifact@v3
+      uses: actions/upload-artifact@v6
       with:
-        name: exe
+        name: exe-${{ matrix.python-version }}
         path: |
           build/**/*cpython*
 
